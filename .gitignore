@@ -1,0 +1,11 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+.idea/
+*.iml
+.vscode/
+.env
+.env.*
+!.env.example
+src/main/resources/application-local.properties
+*.log
